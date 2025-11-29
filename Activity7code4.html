@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+        }
+
+        header {
+            background-color: #000080;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 40px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .form-header h2 {
+            color: #0000ee;
+            text-decoration: underline;
+            font-weight: normal;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .form-header p {
+            font-size: 0.9em;
+            color: #555;
+            line-height: 1.4;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        hr {
+            border: 0;
+            border-top: 1px solid #eee;
+            margin: 25px 0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #fcfcfc;
+            font-size: 1em;
+        }
+
+        .form-group.options div {
+            margin-bottom: 8px;
+        }
+
+        .form-group.options label {
+            display: inline-block;
+            font-weight: normal;
+            margin-left: 5px;
+            color: #444;
+        }
+        
+        .form-group input[type="radio"],
+        .form-group input[type="checkbox"] {
+            margin-right: 5px;
+        }
+
+        .button-group {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+
+        .btn-submit {
+            background-color: #000080;
+            color: white;
+        }
+
+        .btn-next {
+            background-color: #e0e0e0;
+            color: #333;
+        }
+
+        .contact-table {
+            margin-top: 40px;
+        }
+        
+        .contact-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .contact-table th, 
+        .contact-table td {
+            border: 1px solid #aaa;
+            padding: 12px;
+            text-align: left;
+            font-size: 0.95em;
+        }
+
+        .contact-table th {
+            background-color: #f4f4f4;
+            font-weight: bold;
+        }
+
+        .contact-table tr:nth-child(even) {
+            background-color: #e7f3fe;
+        }
+        
+        .contact-table tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        footer p {
+            font-size: 0.8em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>FEEDBACK FORM</h1>
+    </header>
+
+    <div class="container">
+        
+        <div class="form-header">
+            <h2>We Value Your Feedback</h2>
+            <p>Please fill out the form below to share your experience with our website and services. Your response will help us improve our quality and user satisfaction.</p>
+        </div>
+
+        <form>
+            <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" placeholder="Enter your name">
+            </div>
+            
+            <hr>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" placeholder="Enter email">
+            </div>
+
+            <hr>
+
+            <div class="form-group options">
+                <label>Rate Our Service</label>
+                <div>
+                    <input type="radio" id="excellent" name="rating" value="excellent">
+                    <label for="excellent">Excellent</label>
+                </div>
+                <div>
+                    <input type="radio" id="good" name="rating" value="good">
+                    <label for="good">Good</label>
+                </div>
+                <div>
+                    <input type="radio" id="average" name="rating" value="average">
+                    <label for="average">Average</label>
+                </div>
+                <div>
+                    <input type="radio" id="poor" name="rating" value="poor">
+                    <label for="poor">Poor</label>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="form-group options">
+                <label>Preferred Contact Methods</label>
+                <div>
+                    <input type="checkbox" id="contactEmail" name="contactMethod" value="email">
+                    <label for="contactEmail">Email</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="contactPhone" name="contactMethod" value="phone">
+                    <label for="contactPhone">Phone</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="contactChat" name="contactMethod" value="chat">
+                    <label for="contactChat">Chat</label>
+                </div>
+            </div>
+            
+            <hr>
+
+            <div class="form-group">
+                <label for="feedbackType">Type of Feedback</label>
+                <select id="feedbackType" name="feedbackType">
+                    <option value="websiteDesign">Website Design</option>
+                    <option value="customerService">Customer Service</option>
+                    <option value="productQuality">Product Quality</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            
+            <hr>
+
+            <div class="form-group">
+                <label for="comments">Your Comments</label>
+                <textarea id="comments" name="comments" rows="5" placeholder="Enter your comments here..."></textarea>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn btn-submit">Submit</button>
+                <button type="button" class="btn btn-next">Next</button>
+            </div>
+        </form>
+        
+        <div class="contact-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Department</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Customer Support</td>
+                        <td>support@example.com</td>
+                        <td>(123) 456-7890</td>
+                    </tr>
+                    <tr>
+                        <td>Technical Support</td>
+                        <td>help@example.com</td>
+                        <td>(987) 654-3210</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 Feedback Form | Created using HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
